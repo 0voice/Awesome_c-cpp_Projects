@@ -235,6 +235,7 @@
 | [libPhenom](https://github.com/facebook/libphenom) | libPhenom 是一个事件处理框架，用于在 C 语言中构建高性能和高可伸缩性系统。 |
 | [LibSourcey](https://github.com/sourcey/libsourcey) | 适用于实时视频流和高性能网络应用的 C++11 事件驱动 I/O。 |
 | [MiLi](https://github.com/MariadeAnton/MiLi) | 最小的仅头文件 C++ 库。 |
+| [nim_duilib](https://github.com/rhett-lee/nim_duilib) | 基于 duilib 演进的跨平台 C++20 桌面 UI 框架，XML 布局 + Skia 渲染，内置 50+ 控件，支持 Windows/Linux/macOS/FreeBSD。 |
 | [OpenFrameworks](https://github.com/openframeworks/openFrameworks) | 一个用于 C++ 创意编程的跨平台开源工具包。 |
 | [PhotonLibOS](https://github.com/alibaba/PhotonLibOS) | 一个全面的 C++ 框架，具有高效的用户空间线程（带工作窃取的协程）、I/O、网络、RPC、HTTP 等功能，并在阿里巴巴广泛使用。它兼容 C++ 14/17/20/23、Linux、MacOS、x86-64、ARM64、gcc 和 clang。 |
 | [Qt](https://github.com/qt) | 一个跨平台应用程序和 UI 框架。 |
